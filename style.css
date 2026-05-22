@@ -1,0 +1,121 @@
+/* Soft feminine theme */
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    margin: 0;
+    background: #fdeef5; /* light pink */
+    color: #444;
+}
+
+.rtl { direction: rtl; text-align: right; }
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #ff7eb3, #ff65a3); /* pink gradient */
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+.header h1 {
+    margin: 0;
+    font-weight: 600;
+}
+
+/* Navigation */
+.nav a {
+    color: #fff;
+    margin: 0 8px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 12px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 999px;
+}
+
+.nav a:hover {
+    background: rgba(255, 255, 255, 0.35);
+}
+
+/* Blue highlight sentence */
+.highlight {
+    color: #1e90ff; /* Requested blue */
+    font-weight: bold;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+/* Card style */
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 28px;
+    box-shadow: 0 5px 14px rgba(255,0,100,0.15);
+    border: 1px solid #ffb6d9;
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #ff3d8e;
+}
+.image-row {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+
+
+figure {
+    text-align: center;
+}
+
+/* Forms */
+.form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 600;
+    color: #ff3d8e;
+}
+
+.form input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 4px;
+    border-radius: 8px;
+    border: 1px solid #ff8cb6;
+    background: #fff8fb;
+}
+
+button {
+    margin-top: 18px;
+    padding: 12px 18px;
+    background: #ff3d8e;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #e72d7b;
+}
+
+/* Footer */
+.footer {
+    background: #ff7eb3;
+    color: white;
+    text-align: center;
+    padding: 12px 0;
+    margin-top: 45px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ENCS3320-My Tiny Webserver 25/26</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+    <h1>ENCS3320 – My Tiny Webserver 25/26</h1>
+    <p>
+        Welcome to our course
+        <span class="highlight"> Computer Networks, This is a tiny webserver</span>.
+    </p>
+    <nav class="nav">
+        <a href="/main_en.html">Main (English)</a>
+        <a href="/main_ar.html">الصفحة العربية</a>
+        <a href="/protected.html">Protected page</a>
+        <a href="https://www.w3schools.com/python/python_strings.asp" target="_blank">
+            Python Strings (W3Schools)
+        </a>
+        <a href="/logout">Logout</a>
+    </nav>
+</header>
+
+
+<main class="container">
+
+   <section class="card images">
+    <h2>Group Members</h2>
+
+    <div class="image-row">
+
+        <figure>
+            <img src="images/shahd.jpeg" alt="Shahd Eweeda" width="180">
+            <figcaption>
+                Shahd Eweeda<br>
+                ID: 1220560
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/barghouthi.jpeg" alt="Mohammad Dawoud" width="180">
+            <figcaption>
+                Mohammad Dawoud<br>
+                ID: 1211180
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/eyass.jpeg" alt="Eyas Safi" width="180">
+            <figcaption>
+                Eyas Safi<br>
+                ID: 1231233
+            </figcaption>
+        </figure>
+
+    </div>
+</section>
+<section class="card">
+    <h2>About Us</h2>
+    <p>
+        We are a group of Computer Science students at Birzeit University. We come from different
+        areas and backgrounds, and we joined the university driven by our passion for technology
+        and learning. Our studies focus on building strong foundations in computer science and
+        developing practical skills.
+    </p>
+    <p>
+        Throughout our academic journey, we have worked on several programming projects in courses
+        such as data structures, databases, and web programming. We are interested in full-stack
+        development, enjoy designing user interfaces, solving problems, and continuously improving
+        our technical and teamwork skills.
+    </p>
+</section>
+
+
+    <section class="card">
+        <h2>HTTP Cache Concepts</h2>
+        <ol>
+            <li><strong>Cache-Control:</strong> header that tells browsers and proxies how to cache
+                (e.g. <code>max-age</code>, <code>no-store</code>, <code>public</code>).
+            </li>
+            <li><strong>Expires:</strong> older header that gives a date/time when the response
+                should be considered stale.
+            </li>
+            <li><strong>ETag:</strong> unique identifier (tag) for a specific version of a resource.
+                The browser can send it back to check if the file changed.
+            </li>
+            <li><strong>Last-Modified:</strong> date of the last time the resource changed.
+                Used with conditional requests like <code>If-Modified-Since</code>.
+            </li>
+            <li><strong>Age:</strong> approximate time (in seconds) that the response has been in a proxy cache.</li>
+        </ol>
+    </section>
+
+    <section class="card images">
+        <h2>Network diagram</h2>
+        <div class="image-row">
+            <figure>
+                <img src="images/netwrokdiagram.png" alt="Network diagram" width="250">
+                <figcaption>Network Diagram</figcaption>
+            </figure>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>&copy; 2025 ENCS3320 – My Tiny Webserver 25/26</p>
+</footer>
+</body>
+</html>
